@@ -1,0 +1,6 @@
+interface:
+  display_name: "VISTA RNA-seq DE"
+  short_description: "FeatureCounts and VISTA RNA-seq DE reports"
+  default_prompt: "Use $vista-rnaseq-de to build a featureCounts count matrix QMD and strict VISTA DE report."
+policy:
+  allow_implicit_invocation: true
